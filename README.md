@@ -27,13 +27,16 @@ SQL (Data querying & aggregation)
 Power BI (Interactive dashboard & reporting)
 
 📂 Project Structure
+
 Customer-Behavior-Analysis/
 │
 ├── customer_behavior.ipynb          # Data loading, cleaning & EDA (Python)
 ├── customer_behavior.sql            # SQL queries for business analysis
 ├── Customer_behaviour_dashboard.pbix # Power BI Dashboard
 └── README.md                        # Project Documentation
+
 🔎 Project Workflow
+
 1️⃣ Data Loading
 
 Imported dataset using Pandas
